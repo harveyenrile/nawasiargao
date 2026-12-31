@@ -34,27 +34,20 @@ const places = [
   },
   {
     id: '05',
-    title: 'Malinao Sunset and Skate Spot',
-    category: 'Culture',
-    description:
-      'Come golden hour, the Malinao skatepark transforms into one of the liveliest spots on the island. Skaters fill the concrete, food vendors line the sides, and a mix of tourists and locals gather to watch the sun melt into the water. Relaxed, social, and worth every minute.',
-  },
-  {
-    id: '06',
     title: 'Catangnan Bridge',
     category: 'Nature',
     description:
       'A bridge connecting the barangays of Catangnan and Cabitoonan over calm, mangrove-lined waters. As the sun dips toward the horizon, people gather here to watch the sunset paint the sky — a simple, unhurried moment that\'s become a quiet ritual for those who find it.',
   },
   {
-    id: '07',
+    id: '06',
     title: 'Million Dollar View',
     category: 'Nature',
     description:
       'It earns the name. A hilltop vantage point offering a sweeping panorama of Siargao\'s coastline, coconut groves, and the open Pacific stretching into the horizon. Best at sunrise or late afternoon when the light turns everything gold.',
   },
   {
-    id: '08',
+    id: '07',
     title: 'Maasin River',
     category: 'Nature',
     image: { src: '/explore/08.webp', mobile: '/explore/08-mobile.webp' },
@@ -62,14 +55,14 @@ const places = [
       'A freshwater river cutting through dense jungle — perfect for a cool dip after a hot morning on the water. Swing from bamboo over the current, float downstream, and let the canopy close in above you. Bring snacks and stay a while.',
   },
   {
-    id: '09',
+    id: '08',
     title: 'Coconut View',
     category: 'Nature',
     description:
       'Siargao is called the land of coconuts for good reason, and this viewpoint delivers the full picture — endless rows of towering palms framing the sea in every direction. Quiet, simple, and unmistakably Siargao.',
   },
   {
-    id: '10',
+    id: '09',
     title: 'Sugba Lagoon',
     category: 'Island',
     image: { src: '/explore/10.webp', mobile: '/explore/10-mobile.webp' },
@@ -77,7 +70,7 @@ const places = [
       'A sprawling emerald lagoon ringed by jungle in the municipality of Del Carmen. Jump from rope swings into mirror-flat water, paddle a kayak across the lagoon, or simply float and stare at the sky above. One of the most beautiful natural spots in the Philippines.',
   },
   {
-    id: '11',
+    id: '10',
     title: 'Sohoton Cove',
     category: 'Island',
     image: { src: '/explore/11.webp', mobile: '/explore/11-mobile.webp' },
@@ -85,7 +78,7 @@ const places = [
       'A protected cove with dramatic limestone cliffs, hidden sea caves, and a nearby lake with non-stinging jellyfish. One of the most otherworldly natural experiences in the Philippines — only reachable by bangka, which is half the adventure.',
   },
   {
-    id: '12',
+    id: '11',
     title: 'Tri-Island Tour — Guyam, Daku & Naked Island',
     category: 'Island',
     image: { src: '/explore/12.webp', mobile: '/explore/12-mobile.webp' },
@@ -93,7 +86,7 @@ const places = [
       'Three small islands, three completely different moods. Guyam is a postcard-perfect dot of palms. Daku is wide and sandy with coconut vendors and hammocks. Naked Island is a bare sandbar rising out of open water. Take a full day and hit all three.',
   },
   {
-    id: '13',
+    id: '12',
     title: 'Magpupungko Rock Pools',
     category: 'Nature',
     image: { src: '/explore/13.webp', mobile: '/explore/13-mobile.webp' },
@@ -101,7 +94,7 @@ const places = [
       'Natural tidal pools carved into volcanic rock on the island\'s eastern coast, accessible only at low tide. When the ocean recedes, crystal-clear pools reveal themselves — warm, calm, and breathtaking against the rough stone and crashing surf just beyond. Check the tidal schedule before going.',
   },
   {
-    id: '14',
+    id: '13',
     title: 'Bugak Cold Spring',
     category: 'Nature',
     description:
