@@ -15,7 +15,7 @@ export default {
         gold: '#D4B483',    // Soft Gold
       },
       fontFamily: {
-        display: ['Parkinsans', 'sans-serif'],
+        display: ['Fraunces', 'Georgia', 'serif'],
         ui: ['Inter', 'Helvetica', 'sans-serif'],
       },
       letterSpacing: {

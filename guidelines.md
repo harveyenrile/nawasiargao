@@ -32,8 +32,8 @@ cwebp -q 78 output-828.jpg -o hero-1-mobile.webp
 
 ## Brand
 
-- Fonts: **Parkinsans** (display/headings) + **Inter** (UI/body). No other typefaces.
-- Do not use `italic` — Parkinsans has no true italic.
+- Fonts: **Fraunces** (display/headings) + **Inter** (UI/body). No other typefaces.
+- Do not use `italic` on headings — only the upright Fraunces styles are loaded.
 - Color tokens are defined in `tailwind.config.js`. Always use the token names (`cream`, `fg`, `accent`, `muted`, `border`, `palm`, `gold`) rather than raw hex values.
 - Brand voice: calm, grounded, minimal. Avoid "luxury", "curated", "crafted" — favor plain, direct language.
 
